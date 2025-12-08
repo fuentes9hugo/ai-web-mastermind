@@ -1,0 +1,308 @@
+/* ===========================
+   ESTILOS GENERALES
+   =========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Source Sans 3', sans-serif;
+    background-color: #F3ECD9;
+    color: #4B2E1E;
+    line-height: 1.6;
+}
+
+/* ===========================
+   HEADER / NAVEGACIÓN
+   =========================== */
+/* Header y navegación eliminados */
+
+/* ===========================
+   SECCIÓN HERO
+   =========================== */
+
+.hero {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F3ECD9;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-width: 100%;
+}
+
+/* ===========================
+   SECCIÓN SOBRE
+   =========================== */
+
+.about-section {
+    padding: 4rem 2rem;
+    background-color: #FFF7E6;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.about-image {
+    text-align: center;
+}
+
+.about-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.about-image img:hover {
+    transform: scale(1.05);
+}
+
+.about-content h2 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #4B2E1E;
+    margin-bottom: 1.5rem;
+}
+
+.intro-text {
+    font-size: 1.25rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+    color: #4B2E1E;
+    line-height: 1.8;
+}
+
+.personality,
+.abilities {
+    margin-bottom: 2rem;
+}
+
+.personality h3,
+.abilities h3 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #4B2E1E;
+    margin-bottom: 0.75rem;
+}
+
+.personality p,
+.abilities p {
+    font-size: 1rem;
+    color: #4B2E1E;
+    line-height: 1.8;
+}
+
+.btn-primary {
+    background-color: #C78A4A;
+    color: #FFF7E6;
+    border: none;
+    padding: 1rem 2.5rem;
+    font-size: 1.13rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-family: 'Source Sans 3', sans-serif;
+}
+
+.btn-primary:hover {
+    background-color: #E0B070;
+    transform: translateY(-2px);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+/* ===========================
+   SECCIÓN GALERÍA
+   =========================== */
+
+.gallery-section {
+    padding: 4rem 2rem;
+    background-color: #F3ECD9;
+}
+
+.gallery-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-container h2 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #4B2E1E;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.gallery-item {
+    background-color: #D6A15A;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin: 0;
+    padding: 0;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item figcaption {
+    padding: 1rem;
+    text-align: center;
+    background-color: #FFF7E6;
+    color: #4B2E1E;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* ===========================
+   SECCIÓN CONTACTO
+   =========================== */
+/* Sección de contacto eliminada */
+
+/* ===========================
+   FOOTER
+   =========================== */
+
+.footer {
+    background-color: #6B4023;
+    color: #FFF7E6;
+    padding: 2rem;
+    margin-top: 3rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-logo {
+    max-width: 150px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.footer-logo:hover {
+    transform: scale(1.1);
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+
+/* Tablets */
+@media (max-width: 768px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .about-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .intro-text {
+        font-size: 1rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .gallery-item img {
+        height: 200px;
+    }
+}
+
+/* Móviles */
+@media (max-width: 480px) {
+    .about-section,
+    .gallery-section {
+        padding: 2rem 1rem;
+    }
+
+    .about-content h2,
+    .gallery-container h2 {
+        font-size: 1.5rem;
+    }
+
+    .intro-text {
+        font-size: 0.9rem;
+    }
+
+    .personality h3,
+    .abilities h3 {
+        font-size: 1rem;
+    }
+
+    .personality p,
+    .abilities p {
+        font-size: 0.9rem;
+    }
+
+    .btn-primary {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .gallery-item img {
+        height: 200px;
+    }
+
+    .footer-logo {
+        max-width: 100px;
+    }
+}
